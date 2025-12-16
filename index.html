@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+<div id="header">
+    <div class="container">
+        <nav>
+            <img src="pagelogo4.png" class="logo">
+            <ul id="sidemenu">
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#tools">Tools</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+            </ul>
+            <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+        </nav>
+
+        <div class="header-text">
+                <h2>Hello, It's Me!</h2>
+                <h3>Bruce</h3>
+                <h4>I'm a Virtual <span class="assistant">Assistant</span></h4>
+                <p>Dive into the world full of creativity<br> with <span class="assistant">BruxeOp.</span></p>
+        </div>
+    </div>
+</div>
+
+<!---------------------------------------About----------------------------------------->
+
+<div id ="about">
+    <div class ="container">
+        <div class="row">
+
+            <div class="about-col-1">
+                <img src="img1.jpg">
+            </div>
+
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+                <p> Hey there! I'm Bruce, a Virtual Assistant, and I'm here to help small businesses like yours grow, get organized, and save time.
+                    I offer a range of services to make your life easier, including: <br><br><span class="assistant">Social Media Management</span>: From content creation to scheduling, 
+                    I'll manage your social presence so you can focus on what you do best.
+                    <br><br><span class="assistant">Lead Generation</span>: I help businesses fill their sales pipeline with quality leads, doing the research and outreach for you. 
+                    <br><br><span class="assistant">General Virtual Assistant</span>: Admin tasks, email management, calendar organization, I've got you covered!
+                    Ready to take your business to the next level? Let's connect! </p>
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Social Media Management</span><br>Content Creation & Design</li>
+                            <li><span>Lead Generation</span><br>Research & Prospecting</li>
+                            <li><span>Email Marketing</span><br>Email Platforms & Automation</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>Shore Time Dormitel</span><br>Office Assistant</li>
+                            <li><span>The VA Bar</span><br>VA Trainee</li>
+                            <li><span>The VA Bar</span><br>VA Internship</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>Aklan Catholic College 2019 - 2020</span><br>BS Accountancy</li>
+                            <li><span>STI College Kalibo 2023 - Present</span><br>BS Information Technology</li>
+                        </ul>
+                    </div>
+            </div>
+        </div>
+    </div>
+
+<!-----------------------------------Services-------------------------------------->
+
+<div id="services">
+    <div class="container">
+        <div class="row">
+
+            <h1 class="sub-title">Services Offered</h1>
+                <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-hashtag"></i>
+                    <h2>Social Media Management</h2>
+                    <p>I manage your brand's presence across platforms, delivering well-crafted content tailored to your audience and purpose. This includes strategic planning, engaging visuals, timely posting, and proactive community interaction. With consistent messaging and regular analytics reviews, you'll build brand awareness, foster loyal followers, and free up your time to focus on growth—while I handle the rest </p>
+                    <a href="#">Learn more</a>
+                </div>
+
+            <div>
+                <i class="fa-solid fa-magnet"></i>
+                <h2>Lead Generation</h2>
+                <p>I create targeted campaigns designed to attract and capture high-quality leads. By leveraging persuasive content, optimized funnels (like magnets or landing pages), and strategic outreach, I connect businesses with prospects who are ready to engage. The result? A steady pipeline of warm leads that align with your target audience and business goals.</p>
+                <a href="#">Learn more</a>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-envelope"></i>
+                <h2>Email Marketing</h2>
+                <p>I design and automate email campaigns that nurture subscribers into customers. From crafting compelling subject lines and copy to utilizing clean design, personalization, and A/B testing, I optimize every campaign for open rates, clicks, and conversions. With segmented flows, triggered messages, and performance tracking, I ensure each email contributes to measurable growth and engagement.</p>
+                <a href="#">Learn more</a>
+            </div>
+        </div>
+        </div>
+    </div>
+</div>
+<!----------------------------------------Tools------------------------------------------->
+<div id="tools">
+    <div class="container">
+        <h1 class="sub-title">Basic VA Tools</h1>
+            <div class="col-1">
+                <img src="trello.png">
+                <img src="vscode.png">
+                <img src="ms.png">
+                <img src="apollo.png">
+                <img src="mailchimp.png">                    
+                <img src="gsheets.png">
+                <img src="gcalendar.png">  
+    </div>    
+        <h2 class="sub-title">Social Media Marketing</h2>
+            <div class="col-2">
+                <img src="fb.png">
+                <img src="ig.png">
+                <img src="linkedin.png">
+                <img src="tiktok.png">
+                <img src="canva.png">
+                <img src="capcut.png">
+
+    </div>
+        <h3 class="sub-title">Communication Tools</h3>
+            <div class="col-3">
+                <img src="gmail.png">
+                <img src="calendly.png">
+                <img src="whatsapp.png">
+                <img src="zoom.jpg">
+        </div>
+    </div>
+</div>
+
+<!----------------------------------------Projects--------------------------------------->
+<div id="gallery">
+    <div class="container">
+        <h1 class="sub-title1">My Gallery</h1>
+            <div class="worklist">
+                <div class="work">
+                    <img src="work1.png">
+                    <div class="layer">
+                        <h3>Dashboard</h3>
+                        <p>This project involved creating a customizable, user-friendly Dashboard that serves as the central hub for website users.</p>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="work2.png">
+                    <div class="layer">
+                        <h3>Matching Game</h3>
+                        <p>This project revolves around creating an interactive Matching Game that challenges the player's memory and cognitive skills.</p>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="work3.png">
+                    <div class="layer">
+                        <h3>Registration Form</h3>
+                        <p>The form is designed with user input validation, clear field instructions, and an intuitive layout to ensure smooth completion.</p>
+                    </div>
+                </div>
+
+            </div>
+    </div>
+</div>
+
+<!----------------------------------------Contact--------------------------------------->
+
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fa-solid fa-envelope"></i> bruce08052001@gmail.com</p>
+                <p><i class="fa-brands fa-whatsapp"></i> +639626701606</p>
+                <div class="social-icons">
+                    <a href="https://web.facebook.com/profile.php?id=61577140305905"target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-square-facebook"></i></a>
+                    <a href="https://www.instagram.com/bruxe_op/"target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-square-instagram"></i></a>
+                    <a href="https://x.com/BruxeOp62914"target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-square-x-twitter"></i></a>
+                    <a href="https://www.linkedin.com/in/bruce-gelito-6866a2360/"target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-linkedin"></i></a>
+                </div>
+                <a href="CV Bruce.pdf" download class="btn">Download CV</a>
+            </div>
+
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn">Submit</button>
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright © BruxeOp.</p>
+        </div>
+    </div>
+</div>
+
+
+
+
+<script>
+
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+    }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+}
+    
+</script>
+
+<script>
+    
+    var sidemenu = document.getElementById("sidemenu");
+
+    function openmenu(){
+        sidemenu.style.right="0";
+    }
+
+    function closemenu(){
+        sidemenu.style.right="-200px";
+    }
+
+</script>
+<script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbz2wQ6WIdX-b4ltD3hEeBj1T2DQTGqp3HNJbo1DMT0tY0rdYeL0zIB5Bu4mvqyGSOuReA/exec'
+  const form = document.forms['submit-to-google-sheet']
+  const msg = document.getElementById("msg")
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+        msg.innerHTML = "Message sent succesfully!"
+        setTimeout(function(){
+            msg.innerHTML = ""
+        },5000)
+        form.reset()
+      })
+      .catch(error => console.error('Error!', error.message))
+  })
+</script>
+
+</body>
+</html>
